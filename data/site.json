@@ -202,14 +202,6 @@
       "bio": "Leads strategy, client communication and delivery across software development, websites and digital growth projects. Focused on making technology useful, affordable and aligned with real business needs.",
       "photo": "",
       "isLead": true
-    },
-    {
-      "id": "web-dev",
-      "name": "website ",
-      "role": "Websites & Digital Presence",
-      "bio": "Designs and builds responsive business websites, landing pages and online experiences that help brands look professional and convert visitors into enquiries.",
-      "photo": "",
-      "isLead": false
     }
   ],
   "clients": [
