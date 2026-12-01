@@ -206,14 +206,6 @@
   ],
   "clients": [
     {
-      "id": "sample-retail",
-      "name": "Local Retail Partner",
-      "industry": "Retail",
-      "description": "Billing and inventory solutions for daily store operations.",
-      "website": "",
-      "logo": ""
-    },
-    {
       "id": "sample-hospitality",
       "name": "Hospitality Business",
       "industry": "Hotels & Cafes",
