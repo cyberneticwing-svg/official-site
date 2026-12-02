@@ -212,6 +212,22 @@
       "description": "Website updates and digital support for accurate guest communication.",
       "website": "https://mangala-residency.in/",
       "logo": "/uploads/clients/1796142901977-300cc16b.png"
+    },
+    {
+      "id": "2e5d1a5f-b9c6-49c2-b85e-73b1f256c7c7",
+      "name": "Soul Healing",
+      "industry": "Healthcare",
+      "description": "Website design and ongoing maintenance for wellness and client outreach.",
+      "website": "https://soulhealing.org.in/",
+      "logo": "/uploads/clients/1796185007355-e3157c10.webp"
+    },
+    {
+      "id": "11c74fb8-e718-4b9c-90cc-d03bcfd7947a",
+      "name": "Soul Healing",
+      "industry": "Healthcare",
+      "description": "Website design and ongoing maintenance for wellness and client outreach.",
+      "website": "https://soulhealing.org.in/",
+      "logo": "/uploads/clients/1796185009974-7f1a7f3e.webp"
     }
   ]
 }
